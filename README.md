@@ -34,6 +34,16 @@ Calculated from `01_Data/Pakistan_Combined_Climate_Data_2015_2024.csv` (120 mont
 | PC5 | 0.0614 | 1.0230% | 99.6154% |
 | PC6 | 0.0231 | 0.3846% | 100.0000% |
 
+## Visualizations
+
+| Scree Plot | Cumulative Explained Variance |
+| :---: | :---: |
+| ![Scree Plot](03_Visualizations/01_Scree_Plot.png) | ![Cumulative Variance](03_Visualizations/02_Cumulative_Variance.png) |
+
+| PC1 vs PC2 Scatter | PCA Loadings |
+| :---: | :---: |
+| ![PC1 vs PC2 Scatter](03_Visualizations/03_PC1_PC2_Scatter.png) | ![PCA Loadings](03_Visualizations/04_PCA_Loadings.png) |
+
 ## Pipeline Scripts (`Scripts/`)
 
 - `prepare_era5_pakistan.py` — Extracts and cosine-latitude-weights ERA5-Land variables (`t2m`, `d2m`, `sp`, `u10`, `v10`) within `01_Data/pakistan_boundary.geojson` *(requires the raw ERA5 `.nc` file in `01_Data/`, excluded from Git via `.gitignore`)*.
